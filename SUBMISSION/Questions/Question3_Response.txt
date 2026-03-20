@@ -1,0 +1,54 @@
+QUESTION 3 RESPONSE: INVESTIGATION CANDIDATE DISCOVERY
+
+Visual analytics provides systematic methodology for discovering investigation candidates by analyzing network topology and entity characteristics. Rather than intuition, FishEye employs data-driven discovery to identify targets beyond the initial five suspects.
+
+DISCOVERY METHODOLOGY: VISUAL ANALYTICS APPROACH
+
+Three complementary discovery techniques identify candidates. First, risk-score analysis identifies entities with suspicious indicators matching known operators. Second, network topology analysis reveals central coordination nodes. Third, multi-metric convergence identifies entities exhibiting multiple suspicious characteristics simultaneously.
+
+Unlike identifying known suspects, discovery works backward: starting with suspicious characteristics of confirmed illegal operators (PNG XI: 0.938 risk, 399 connections; Mar del Oeste: 0.826 risk, 356 connections), FishEye systematically scans the 3,428-entity network for similar profiles.
+
+TOP INVESTIGATION CANDIDATES DISCOVERED
+
+**Tier 1 - Critical Priority (Risk 0.88-0.99):**
+
+SeaSpray Wave SRL Solutions (Risk: 0.991, 391 connections) exhibits extreme similarity to known suspects—massive centrality matching PNG XI's 399, vessel-operation naming references, and structures indicating coordination hub status.
+
+Ocean Fisheries Llc (Risk: 0.948, 400 connections) shows nearly identical characteristics to PNG XI LINE: 400 direct connections, fleet coordination naming, organizational structure consistent with beneficial ownership concealment. This entity may represent parallel operation or duplicate network layer.
+
+Organization 903311212 (Risk: 0.888, 390 connections) displays extreme centrality approaching known suspect levels, suggesting hub-level coordination role. Numeric identifier indicates disguised organizational structure common in illicit networks.
+
+**Tier 2 - High Priority (Risk 0.50-0.61):**
+
+Organization 341411 (Risk: 0.613, 247 connections) shows moderate-to-high centrality with operational role indicators. Betweenness centrality (0.033) indicates information-flow control, suggesting coordination function.
+
+Organization 979893388 (Risk: 0.504, 205 connections) exhibits relationship profile similar to Faroe Islands Shrimp Shark (208 connections, 0.589 risk). This organization likely occupies equivalent operational niche within network hierarchy.
+
+**Tier 3 - Investigation Recommended (Risk 0.15-0.27):**
+
+Amanda Mckenzie (Person, Risk: 0.275, 100 connections) represents anomalous profile—individual with extreme network integration. Person-entities with 100+ connections indicate nominee structure or beneficial ownership concealment.
+
+WHY VISUAL ANALYTICS DISCOVERS THESE ENTITIES
+
+Traditional investigation requires existing intelligence linking entities to illegal activity. Visual analytics reverses this: it identifies entities matching known illegal patterns without requiring prior knowledge. The methodology detects:
+
+1. **Extreme Centrality**: 300+ connections without legitimate commercial justification suggest coordination hubs.
+
+2. **Betweenness Control**: High betweenness (>0.03) indicates information-flow control, typical of coordination nodes.
+
+3. **Naming Patterns**: Vessel references (SeaSpray, Ocean Fisheries), organizational structures (LLC, Solutions), and numeric identifiers indicate functional roles in IUU operations.
+
+4. **Relationship Distribution**: Entities with 30-50% ownership relationships suggest shell networks; 20%+ family relationships indicate nominee structures.
+
+5. **Geographic Clustering**: Secondary candidates cluster in weak-governance jurisdictions (Rio Isla, Vesperlandia) with primary suspects.
+
+VISUAL DISCOVERY ADVANTAGES
+
+Network metrics enable automated scanning—the system identifies candidates matching known profiles without manual investigation. As investigators identify additional confirmed IUU operators, thresholds recalibrate, continuously discovering new candidates using identical methodology.
+
+INVESTIGATION RECOMMENDATIONS
+
+SeaSpray Wave and Ocean Fisheries Llc warrant immediate investigation—risk profiles essentially match PNG XI and Mar del Oeste, yet operate apparently parallel functions. Organizations 341411 and 979893388 show operational specialization consistent with secondary suspects (Faroe Islands Shrimp Shark model).
+
+The visualization approach scales to entire 3,428-entity network, automatically identifying candidates matching illegal operator profiles. This transforms intelligence from reactive (waiting for reports) to proactive (systematically scanning for suspicious patterns).
+

@@ -1,0 +1,72 @@
+{
+  "total_nodes": 3428,
+  "total_edges": 11069,
+  "top_entities": [
+    {
+      "id": "png xi  Line",
+      "type": "company",
+      "degree": 399,
+      "risk_score": 0.9384073898749146
+    },
+    {
+      "id": "Mar del Oeste Pic",
+      "type": "company",
+      "degree": 356,
+      "risk_score": 0.8256874864868489
+    },
+    {
+      "id": "Faroe Islands Shrimp Shark",
+      "type": "company",
+      "degree": 208,
+      "risk_score": 0.5889466663487628
+    },
+    {
+      "id": "Playa del Cielo Kga",
+      "type": "company",
+      "degree": 174,
+      "risk_score": 0.40616537151376386
+    },
+    {
+      "id": "Spanish Shrimp  Carriers",
+      "type": "company",
+      "degree": 96,
+      "risk_score": 0.23092217038255414
+    },
+    {
+      "id": "Benton Ltd. Liability Co",
+      "type": "company",
+      "degree": 48,
+      "risk_score": 0.0922832264750553
+    },
+    {
+      "id": "19",
+      "type": "vessel",
+      "degree": 27,
+      "risk_score": 0.0631952385774871
+    },
+    {
+      "id": "PC",
+      "type": "vessel",
+      "degree": 19,
+      "risk_score": 0.048462017616357565
+    },
+    {
+      "id": "Olas del Sur Inc",
+      "type": "company",
+      "degree": 15,
+      "risk_score": 0.037187390656943556
+    },
+    {
+      "id": "The Salty Pearl River S.p.A. Export",
+      "type": "company",
+      "degree": 17,
+      "risk_score": 0.03680527141824856
+    }
+  ],
+  "link_types": {
+    "membership": 3777,
+    "partnership": 2917,
+    "family_relationship": 2395,
+    "ownership": 1980
+  }
+}
